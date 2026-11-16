@@ -1,0 +1,24 @@
+{
+  "name": "har-redact",
+  "version": "1.0.0",
+  "description": "Zero-dependency Chrome HAR 1.2 sanitizer CLI & ESM library that scrubs cookies, API keys, query tokens, and JSON postData secrets.",
+  "type": "module",
+  "main": "./cli.mjs",
+  "bin": {
+    "har-redact": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "har",
+    "sanitizer",
+    "redact",
+    "security",
+    "chrome-devtools",
+    "debugging",
+    "privacy"
+  ],
+  "homepage": "https://global-utils.com/en/har-analyzer",
+  "license": "MIT"
+}
