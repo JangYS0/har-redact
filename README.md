@@ -1,5 +1,7 @@
 # har-redact
 
+[![CI](https://github.com/JangYS0/har-redact/actions/workflows/ci.yml/badge.svg)](https://github.com/JangYS0/har-redact/actions/workflows/ci.yml) ![Node >=18](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-0f172a?style=flat-square) ![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
 Zero-dependency CLI and ESM helper for scrubbing secrets from Chrome/Firefox/Edge **HAR 1.2** network captures before attaching them to Jira tickets, GitHub issues, or vendor support emails.
 
 Need a visual waterfall timeline + one-click redaction without installing Node? Use the client-side browser companion (0 bytes uploaded): **[https://global-utils.com/en/har-analyzer](https://global-utils.com/en/har-analyzer)** (한국어: **[https://global-utils.com/ko/har-analyzer](https://global-utils.com/ko/har-analyzer)**).

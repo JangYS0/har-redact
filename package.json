@@ -20,5 +20,10 @@
     "privacy"
   ],
   "homepage": "https://global-utils.com/en/har-analyzer",
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Yunseok Jang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JangYS0/har-redact.git"
+  }
 }
